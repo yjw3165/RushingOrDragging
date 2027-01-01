@@ -1,0 +1,28 @@
+﻿[한국어] 유의사항
+
+- 인터넷에서 받은 음원이나, BG(틀어 둔 곡)가 섞인 녹음을 인터넷에 올리거나 다른 사람에게 나누면
+  저작권 문제가 될 수 있습니다. 먼저 권리자의 허락을 받으세요.
+- 음원을 받을 때는 그 음원이 있는 서비스의 약관도 확인하세요.
+- 이 앱으로 연 음원의 권리는 그 음원의 권리자에게 있습니다. 앱은 그 권리를 주지 않습니다.
+- '곡 저장'으로 만든 .rushdrag 파일은 암호화되어, 저장한 PC의 같은 윈도우 계정에서만 열립니다.
+  윈도우를 다시 설치하면 열 수 없으니, 원본 음원은 따로 보관하세요.
+
+
+[English] Please note
+
+- Posting or sharing downloaded music, or recordings mixed with BG (the song you played along with),
+  may infringe copyright. Get permission from the rights holder first.
+- When you download music, also check the terms of the service it comes from.
+- Rights to any music opened in this app belong to its rights holders. The app does not grant any of those rights.
+- The .rushdrag files made with "Save song" are encrypted and open only on the same Windows account of the PC
+  that saved them. They cannot be opened after Windows is reinstalled, so keep the original music files.
+
+
+[日本語] ご注意
+
+- インターネットから取得した音源や、BG（流した曲）が入った録音をネットに公開したり他の人に渡したりすると、
+  著作権の問題になることがあります。先に権利者の許可を得てください。
+- 音源を取得するときは、そのサービスの利用規約も確認してください。
+- このアプリで開いた音源の権利は、その音源の権利者にあります。アプリがその権利を与えることはありません。
+- 「曲を保存」で作った .rushdrag ファイルは暗号化され、保存したPCの同じWindowsアカウントでのみ開けます。
+  Windowsを再インストールすると開けなくなるため、元の音源は別に保管してください。

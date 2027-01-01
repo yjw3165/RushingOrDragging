@@ -1,0 +1,68 @@
+﻿[한국어] 사용 조건 (프리웨어)
+
+Were you rushing or were you dragging?
+© 2026 sheep (yjw3165@gmail.com)
+코드는 Claude(AI)가 작성했습니다.
+
+앱을 사용하면 아래 조건에 동의한 것으로 봅니다.
+
+1. 무료로 쓸 수 있습니다
+   누구나 돈을 내지 않고 쓸 수 있습니다. 혼자 하는 연습뿐 아니라 레슨, 합주, 공연에 써도 됩니다.
+   쓰는 PC의 수에는 제한이 없고, 자기가 쓰려고 사본을 보관해도 됩니다.
+
+2. 하면 안 되는 것
+   - 앱을 팔거나, 돈을 받는 상품에 넣는 것
+   - 허락 없이 앱 파일을 다른 곳에 올리거나 나누는 것. 소개할 때는 다운로드 페이지의 링크를 알려 주세요.
+   - 앱을 고쳐서 배포하거나, 자기가 만든 앱이라고 하는 것
+
+3. 녹음한 것
+   제작자는 이 앱으로 만든 녹음에 아무 권리도 주장하지 않습니다.
+   다만 녹음에 다른 곡이 섞여 있으면 그 곡의 권리는 권리자에게 있습니다. Notice.txt를 함께 읽어 주세요.
+
+4. 함께 들어 있는 다른 프로그램
+   ONNX Runtime, Beat This!, beat_this_cpp는 각자의 라이선스(MIT)를, Visual C++ 런타임은 Microsoft의 조건을 따릅니다.
+   2번 조건은 이들의 라이선스가 허락하는 것을 막지 않습니다. MIT 라이선스 전문은 이 폴더에 있습니다.
+
+5. 보증과 책임
+   앱은 있는 그대로 제공하며, 어떤 보증도 하지 않습니다. 법이 허용하는 범위에서, 제작자는 앱을 쓰다가 생긴
+   손해(녹음이나 저장한 곡이 사라지는 것 포함)를 책임지지 않습니다. 중요한 녹음은 따로 보관하세요.
+
+6. 조건이 바뀔 때
+   새 버전에서는 조건이 바뀔 수 있습니다. 이미 받은 버전에는 그 버전에 들어 있던 조건이 그대로 적용됩니다.
+
+한국어와 영어의 뜻이 다르면 한국어를 따릅니다.
+
+
+[English] Terms of use (freeware)
+
+Were you rushing or were you dragging?
+© 2026 sheep (yjw3165@gmail.com)
+The code was written by Claude (AI).
+
+By using the app, you agree to these terms.
+
+1. Free to use
+   Anyone may use the app at no cost, for practice as well as for lessons, rehearsals and performances.
+   You may use it on any number of PCs and keep copies for yourself.
+
+2. What you may not do
+   - Sell the app, or include it in a paid product
+   - Upload or share the app files elsewhere without permission. To recommend the app, share a link to its download page.
+   - Distribute a modified version, or claim that you made the app
+
+3. Your recordings
+   The author claims no rights to the recordings you make with the app.
+   If a recording contains someone else's music, the rights to that music belong to its rights holders. See Notice.txt.
+
+4. Other software included
+   ONNX Runtime, Beat This! and beat_this_cpp are under their own licenses (MIT). The Visual C++ runtime is under
+   Microsoft's terms. Section 2 does not limit what those licenses allow. The MIT license texts are in this folder.
+
+5. No warranty
+   The app is provided as is, without warranty of any kind. To the extent the law allows, the author is not liable for
+   any damage from using the app, including lost recordings or saved songs. Keep copies of important recordings.
+
+6. Changes
+   Later versions may have different terms. The version you already have keeps the terms that came with it.
+
+If the Korean and English texts differ, the Korean text applies.
